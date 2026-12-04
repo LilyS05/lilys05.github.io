@@ -1,5 +1,5 @@
 ---
-![My McKesson internship](/images/YOUR-FILE-NAME.jpg)
+![My McKesson internship](/images/mckesson-wellverse.jpg)
 title: "Extended Care Inside Sales Internship: McKesson Medical-Surgical"
 excerpt: "A summer sales internship rotating through four Extended Care teams: prospecting, cold calling, creating marketing materials, and taking part in the Wellverse brand launch."
 collection: portfolio
