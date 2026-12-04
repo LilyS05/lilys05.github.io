@@ -4,7 +4,7 @@ excerpt: "A team sales role-play as Paycom's sales reps. We built three tiered p
 collection: portfolio
 course: "MKTG 4554: Principles of Professional Selling"
 term: "Spring 2025"
-date: 2025-05-01
+date: 2026-11-28
 ---
 
 **Class:** MKTG 4554 – Principles of Professional Selling
