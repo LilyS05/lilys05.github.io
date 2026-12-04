@@ -4,7 +4,7 @@ excerpt: "A semester-long business proposal for a brand I created, covering prod
 collection: portfolio
 course: "MTG 3064: Cornerstones of Entrepreneurship"
 term: "Fall 2025"
-date: 2025-12-01
+date: 2026-11-27
 ---
 
 **Class:** MTG 3064 – Cornerstones of Entrepreneurship
