@@ -12,44 +12,21 @@ redirect_from:
 <!-- WITH YOUR OWN CONTENT. DO NOT SUBMIT ROBIN HOKIE'S WORDS.    -->
 <!-- ============================================================ -->
 
-I am a senior in the School of Communication at Virginia Tech, concentrating in
-strategic communication and digital media, set to graduate in May 2027. This portfolio
-covers my full four years in the major — from my first public speaking course as a
-freshman through CMST 4714: The Human Communicator in an Era of AI, the capstone-style
-course I am finishing this semester. It exists to answer a question I first ran into as
-an eighteen-year-old annoyed at my own Instagram feed, long before I had the vocabulary
-for it: what does a human communicator actually do that an AI cannot?
+I’m Lily Sandusky, a senior in the School of Communication at Virginia Tech with minors in Professional Sales and Entrepreneurship. I’m set to graduate in May 2027. This portfolio brings together work from across my time at Virginia Tech, from building my own small business to designing a magazine and working in healthcare sales. As I finish CMST 4714, The Human Communicator in an Era of AI, I’ve been looking back at those experiences with a question in mind. What do I bring to a conversation when AI can already draft a pitch, write a follow-up email, or summarize what a customer said?
 
-My short answer, after four years of coursework and, this semester, sitting with
-Shannon and Weaver, Escarpit, Hall, and Eco: a human communicator does not just
-transmit information. She produces meaning in a specific social and historical context,
-for a specific reader, in full awareness that her words will be interpreted,
-reinterpreted, and — now — processed by systems that have their own intentions about
-what content should reach which audience.
+I started to find my answer during my summer internship with McKesson Medical-Surgical. Early on, I spent a lot of time thinking about what I was going to say before a cold call. As I got more comfortable, I started paying more attention to what the person on the other end was telling me. That helped me ask better questions and figure out whether a follow-up would actually be useful. Reading Shannon and Weaver, Escarpit, Hall, and Eco this semester gave me a way to think about that shift. The same message can land differently depending on who’s receiving it, what they already know, and what they need in that moment.
 
-That last part is what CMST 4714 calls *intentio algorithmi*. Understanding it does not
-make me pessimistic about my field. It makes me clearer about what I am actually being
-hired to do — and looking back at my earlier coursework, I can see I was circling this
-question long before I had a name for it.
+In CMST 4714, we also discussed intentio algorithmi, which helped me think about how the systems that deliver our messages shape who sees them and how they’re presented. I thought about that when studying AI-drafted patient portal messages. The wording can sound reassuring, but a patient may be reading it while worried and waiting for a clear answer about what to do next. As a cancer survivor, I know how much it matters to feel heard when you’re on the receiving end of healthcare communication. That’s something I want to carry into my career in healthcare sales. I want to understand the person I’m speaking with, communicate clearly, and follow through on what I say I’ll do.
 
 ## What I bring
 
-Alongside my coursework, I have spent two years as a writer and content coordinator for
-a regional nonprofit focused on housing equity, and I interned for a summer with a
-mid-size marketing agency where I watched a content team adopt AI drafting tools and
-spend more time editing for tone than they had previously spent writing. Both
-experiences show up directly in this portfolio: as course projects that used them as
-real case studies, and as the practical experience that keeps my theoretical arguments
-honest.
+Alongside my coursework, I’ve put what I’ve learned about communication into practice through sales, design, and entrepreneurship. At the New River Valley Home Builders Association, I sold 18 pages of advertising and taught myself Adobe InDesign to build The NRV Blueprint from scratch. During my summer internship with McKesson Medical-Surgical, I rotated across four Extended Care Inside Sales teams, cold-called prospective customers, and created materials for healthcare providers and patients. I also started PURRse, a small business selling clear, stadium-approved bags, where customer feedback helped me decide what to order and how to price it. These experiences run through my portfolio and give me something concrete to draw on when I talk about communication. I’ve had to earn someone’s attention on a cold call, turn feedback into a design decision, and explain the same product differently depending on who’s reading about it.
 
 ## This portfolio
 
-The work below is organized chronologically by academic year, from my first public
-speaking course as a freshman to the AI analysis memos and presentation I produced this
-fall in CMST 4714. None of it is a polished final product — each piece is a document of
-thinking in progress at a particular point in my education, and read together they are
-meant to show development, not just a final semester's output. The revision history of
-this repository shows how the CMST 4714 pieces specifically developed.
+I’ve organized this portfolio to start with my professional accomplishments and then move into my coursework. The first section includes my healthcare sales internship with McKesson Medical-Surgical, my work selling ads and designing The NRV Blueprint, and my experience starting PURRse. Each project explains what I did, what I learned, and how I’ve carried those lessons into my next experience.
+
+The coursework section includes my Paycom sales negotiation, my ShadeHaus business proposal, and my work in CMST 4714 on communication and AI. These projects show how I’ve developed as a communicator across different settings, from adjusting a pitch in response to a buyer’s concerns to thinking through how someone might interpret an AI-drafted healthcare message. Together, the sections show how I’ve used what I learned in class and how my experiences outside the classroom have shaped the questions I bring back to it.
 
 <!-- ============================================================ -->
 <!-- END OF EXAMPLE. START YOUR OWN ABOUT PAGE ABOVE THIS LINE.  -->
