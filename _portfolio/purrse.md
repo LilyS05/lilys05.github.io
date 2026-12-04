@@ -4,7 +4,7 @@ excerpt: "A small business I started to sell clear, stadium-approved bags. I val
 collection: portfolio
 course: "Founder, PURRse"
 term: "August 2025 – December 2026"
-date: 2026-12-29
+date: 2026-11-29
 ---
 
 **Role:** Founder
