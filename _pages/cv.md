@@ -57,12 +57,6 @@ B.A. in Communication with minor in Professional Sales -- Expected May 2027 Grad
 - Guided customers through purchase decisions with attention to styling, fit and brand story/value.
 - Assisted in managing floor presentation and customer service standards.
 
-- Writing and editing for multiple registers and audiences
-- Markdown, GitHub Pages, basic HTML
-- APA and AP style
-- HokieAI, ChatGPT (disclosure-compliant use)
-- Spanish (conversational)
-
 ## Coursework Represented in This Portfolio
 
 - CMST 4714: The Human Communicator in an Era of AI (Senior, Fall 2026)
