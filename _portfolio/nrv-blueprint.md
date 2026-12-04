@@ -4,7 +4,7 @@ excerpt: "Sold 18 pages of advertising and designed a nearly 60-page magazine fr
 collection: portfolio
 course: "New River Valley Home Builders Association — Ad Sales and Magazine Design Intern"
 term: "August 2025 – January 2026"
-date: 2026-01-31
+date: 2026-11-30
 ---
 
 **Role:** Ad Sales and Magazine Design Intern, New River Valley Home Builders Association
