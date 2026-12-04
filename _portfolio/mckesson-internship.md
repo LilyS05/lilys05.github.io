@@ -4,7 +4,7 @@ excerpt: "A summer sales internship rotating through four Extended Care teams: p
 collection: portfolio
 course: "McKesson Medical-Surgical — Extended Care Inside Sales Intern"
 term: "Summer 2026"
-date: 2026-08-31
+date: 2026-12-01
 ---
 
 **Role:** Extended Care Inside Sales Intern, McKesson Medical-Surgical
